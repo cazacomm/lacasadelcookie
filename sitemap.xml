@@ -24,7 +24,7 @@
 
   <url>
     <loc>https://www.lacasadelcookie.fr/blog/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -158,6 +158,13 @@
   <url>
     <loc>https://www.lacasadelcookie.fr/blog/commander-cookies-reception-lourdes/</loc>
     <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://www.lacasadelcookie.fr/blog/tendances-cookies-fetes-fin-annee/</loc>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
